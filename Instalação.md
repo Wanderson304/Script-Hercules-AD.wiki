@@ -18,7 +18,7 @@ Olá, você tem duas opções para configurar o Zeus 365 <br>
 
 #### Opção 01
 
-ASSISTA O VÍDEO DE INSTALAÇÃO [CLIQUE AQUI](https://www.youtube.com/watch?v=H29OyZECxWw&list=PL6X1uOqoBPc0Um6L5r65NFr4sQ2YkvoNH&index=2) <br>
+ASSISTA O VÍDEO DE INSTALAÇÃO [CLIQUE AQUI](https://www.youtube.com/watch?v=0YtyO9l-E_A&list=PL6X1uOqoBPc2E1GGCj2UY2gC6RYqY1Sxz) <br>
 
 #### Opção 02 <br>
 
