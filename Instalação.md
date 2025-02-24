@@ -1,6 +1,6 @@
-**Instalação**
-
 << [VOLTAR PARA TELA INICIAL](https://github.com/Wanderson304/Script-Hercules-AD) <br>
+
+**Instalação**
 
 ================================================================================
 
