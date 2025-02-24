@@ -1,1 +1,1 @@
-Welcome to the Script-Hercules-AD wiki!
+<< [VOLTAR PARA TELA INICIAL](https://github.com/Wanderson304/Script-Hercules-AD) <br>
