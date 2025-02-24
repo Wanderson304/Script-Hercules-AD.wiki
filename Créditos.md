@@ -13,4 +13,8 @@ Descrição: Usamos o script de exportação de grupos <br>
 Nome: Documentação do PowerShell<br>
 Site: [Veja aqui](https://learn.microsoft.com/pt-br/powershell/module/microsoft.powershell.core/about/about_parameters?view=powershell-7.5) <br>
 Descrição: Validamos alguns comandos  <br>
-           
+
+**Criador do Zeus 365** 
+
+Nome: Wanderson Silva <br>
+Contato: [Linkedin](https://www.linkedin.com/in/wanderson-silva-print-ele-dele-995154105/) <br>
