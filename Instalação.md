@@ -10,7 +10,7 @@ Para usar o Hércules garanta que seu servidor ou computador atende aos requisit
 > - Microsoft Excel 2016 ou Superior | com recurso de Power Query <br>
 > - Excel com macros habilitada   <br>
 > - PowerShell V.5 ou Superior <br>
-> - Windows 10 ou Superior com RSAT instalado <br>
+> - Windows 10 Pro ou Superior com RSAT instalado <br>
 > - Computador ingressado no domínio que deseja exportar o relatórios <br>
 > - Um Usuário com permissão de leitura no Active Directory <br>
 
