@@ -1,3 +1,5 @@
+<< [VOLTAR PARA TELA INICIAL](https://github.com/Wanderson304/Script-Hercules-AD) <br>
+
 <div align="center">
 
 ## Me pague um café
