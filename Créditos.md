@@ -1,6 +1,6 @@
-**Créditos**
-
 << [VOLTAR PARA TELA INICIAL](https://github.com/Wanderson304/Script-Hercules-AD) <br>
+
+**Créditos**
 
           
 50% desse script é uma coleção de Script pré-prontos de sites de comunidade e GitHub <br>
