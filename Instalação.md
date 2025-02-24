@@ -78,9 +78,10 @@ Instalar RSAT<br>
 [[ATENÇÃO]]
 
 Não recomendamos rodar esse Script dentro do servidor de AD, com a ajuda do RSAT você pode importar o modulo do Windows AD em uma máquina cliente<br>
-Abaixo um tutorial sobre como instalar p RSAT de diversas maneiras, mas você pode verificar outras formas <br>
+Abaixo duas opções de tutoriais sobre como instalar o RSAT de diversas maneiras, em um cliente Windows,mas você pode verificar outras formas <br>
 
-[CLIQUE AQUI PARA ACESSAR O TUTOEIAL DE INSTALÇÃO DO RSAT](https://www.itprotoday.com/powershell/how-to-import-the-powershell-active-directory-module) <br>
+[INSTALAR RSAT OPÇÃO 1](https://www.varonis.com/pt-br/blog/powershell-active-directory-module) <br>
+[INSTALAR RSAT OPÇÃO 2](https://www.itprotoday.com/powershell/how-to-import-the-powershell-active-directory-module) <br>
 
 #### Passo 6 <br>
 
