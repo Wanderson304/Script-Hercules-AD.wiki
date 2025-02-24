@@ -66,9 +66,9 @@ Agora jogue a pasta **Script-Zeus** para dentro da unidade C:\ do seu Sistema
 
 #### Passo 4 <br>
 
-Adicionar o caminho **C:\Script-Hercules** na lista confiável do Excel
+Adicionar o caminho **C:\Script-Hercules** na lista confiável do Excel <br>
 
-Abaixo eu uso um exemplo do Script-Zeus, mas o passo a passo se aplica ao Script-Hercules<br>
+No link abaixo eu uso um exemplo do Script-Zeus, mas o passo a passo se aplica ao Script-Hercules <br>
 [CLIQUE AQUI PARA VER O PASSO A PASSO](https://www.youtube.com/watch?v=wvFBICwTgbs&list=PL6X1uOqoBPc0Um6L5r65NFr4sQ2YkvoNH&index=35) <br>
 
 #### Passo 5 <br>
