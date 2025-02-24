@@ -82,7 +82,7 @@ Abaixo um tutorial sobre como instalar p RSAT de diversas maneiras, mas você po
 
 [CLIQUE AQUI PARA ACESSAR O TUTOEIAL DE INSTALÇÃO DO RSAT](https://www.varonis.com/pt-br/blog/powershell-active-directory-module) <br>
 
-### Passo 6: <br>
+### Passo 6 <br>
 
 Usar o Script-Hercules <br>
 
