@@ -64,14 +64,14 @@ Agora jogue a pasta **Script-Zeus** para dentro da unidade C:\ do seu Sistema
 
 ![image](https://github.com/user-attachments/assets/866c3904-1497-4d1e-98f3-e7cea0bb09fa)
 
-#### Passo 5 <br>
+#### Passo 4 <br>
 
 Adicionar o caminho **C:\Script-Hercules** na lista confiável do Excel
 
 Abaixo eu uso um exemplo do Script-Zeus, mas o passo a passo se aplica ao Script-Hercules<br>
 [CLIQUE AQUI PARA VER O PASSO A PASSO](https://www.youtube.com/watch?v=wvFBICwTgbs&list=PL6X1uOqoBPc0Um6L5r65NFr4sQ2YkvoNH&index=35) <br>
 
-#### Passo 6 <br>
+#### Passo 5 <br>
 
 Instalar RSAT<br>
 
@@ -82,7 +82,7 @@ Abaixo um tutorial sobre como instalar p RSAT de diversas maneiras, mas você po
 
 [CLIQUE AQUI PARA ACESSAR O TUTOEIAL DE INSTALÇÃO DO RSAT](https://www.varonis.com/pt-br/blog/powershell-active-directory-module) <br>
 
-### Passo 7: <br>
+### Passo 6: <br>
 
 Usar o Script-Hercules <br>
 
