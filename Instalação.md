@@ -58,7 +58,6 @@ Após baixar a pasta zipada **Script-Hercules** Extraia para o mesmo nome  <br>
 [[ATENÇÃO:]] 
 Dentro da pasta **Script-Hercules** não pode ter outra pasta **Script-Hercules**
 
-![image](https://github.com/user-attachments/assets/9c7c10b3-9364-4c4e-9c69-fbd73359dc8d)
 
 Agora jogue a pasta **Script-Zeus** para dentro da unidade C:\ do seu Sistema
 
