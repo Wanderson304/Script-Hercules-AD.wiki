@@ -3,7 +3,7 @@
 **Créditos**
 
           
-50% desse script é uma coleção de Script pré-prontos de sites de comunidade e GitHub <br>
+50% desse script é uma coleção de Script pré-prontos de sites de comunidade e GitHub. <br>
 Abaixo a lista dos sites que colaboraram indiretamente"
         
 Nome: Usuário Neally da comunidade spicework <br>
