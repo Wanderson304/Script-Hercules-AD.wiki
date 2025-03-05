@@ -14,7 +14,7 @@ Para usar o Hércules garanta que seu servidor ou computador atende aos requisit
 > - Computador ingressado no domínio que deseja exportar o relatórios <br>
 > - Um Usuário com permissão de leitura no Active Directory <br>
 
-Olá, você tem duas opções para configurar o Zeus 365 <br>
+Olá, você tem duas opções para configurar Hércules Ad<br>
 
 #### Opção 01
 
