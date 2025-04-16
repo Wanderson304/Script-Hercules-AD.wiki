@@ -28,7 +28,7 @@ SIGA O PASSO A PASSO ABAIXO:
 Verifique se seu computador está usando o PowerShell V.5 ou versão superior<br>
 
 Caso SIM - AVANCE PARA O PASSO 2  <br>
-Caso NÃO - CLIQUE [AQUI](https://learn.microsoft.com/pt-br/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.5) para baixar o PowerShell V.7 e faça a instalação.
+Caso NÃO - CLIQUE [AQUI](https://learn.microsoft.com/pt-br/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.5) para baixar o PowerShell V.5 ou posterior e faça a instalação.
 
 #### Passo 2:  <br>
 Verifique se Excel que você está usando é o 2016 ou posterior  <br>
